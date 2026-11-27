@@ -61,3 +61,9 @@ The Predictive Maintenance Monitoring System is a simple and useful IoT project 
 
 This project demonstrates how IoT technology can make industrial monitoring easier, smarter, and more efficient.
 
+Learn More
+Explore the KiwisIoT platform to build and monitor more IoT projects:
+
+Website: https://www.kiwisiot.com/
+
+GitHub Projects: https://github.com/Kiwistron/KiwisIoT-Projects
